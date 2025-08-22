@@ -1,0 +1,19 @@
+<?php
+
+// Copy this file to config.php and fill in your database details.
+
+return [
+    // A projekt gyökérkönyvtára
+    'root_path' => dirname(__DIR__) . DIRECTORY_SEPARATOR,
+    'db' => [
+        'host' => 'localhost',
+        'name' => 'pharmacy_db',
+        'user' => 'root',
+        'pass' => '',
+    ],
+    'app' => [
+        'name' => 'Gyógyszerész a háznál',
+        'url' => 'http://localhost',
+    ]
+];
+

@@ -1,0 +1,12 @@
+gyogyszereszht/*
+!gyogyszereszht/api/
+gyogyszereszht/api/*
+!gyogyszereszht/api/login.php
+!gyogyszereszht/config/
+gyogyszereszht/config/*
+!gyogyszereszht/config/config.php
+!gyogyszereszht/config/config.php.example
+!gyogyszereszht/tests/
+gyogyszereszht/tests/*
+!gyogyszereszht/tests/login_integration_test.sh
+
